@@ -1,4 +1,4 @@
-# Principles
+# System Architecture & Design Patterns
 
 I've gone over a lot of the principles behind the design of this website in `README.md`, but here I'd like to touch on some of the more technical principles:
 
